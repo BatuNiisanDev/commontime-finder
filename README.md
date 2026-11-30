@@ -7,9 +7,13 @@ the purpose of this app:
 ## Depedencies
 
 ### IPython.display
-'pip install ipython'
+```
+pip install ipython
+```
 ### Pandas
-'pip install pandas'
+```
+pip install pandas
+```
 
 ## Installation
 - git clone this repository
