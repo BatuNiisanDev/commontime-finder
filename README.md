@@ -10,3 +10,13 @@ the purpose of this app:
 'pip install ipython'
 ### Pandas
 'pip install pandas'
+
+## Installation
+- git clone this repository
+```
+git clone https://github.com/BatuNiisanDev/commontime-finder
+```
+- run app.py
+```
+python app.py
+```
