@@ -14,9 +14,11 @@ pip install ipython
 ```
 pip install pandas
 ```
+### Google places API
+optional, API key required when using "Cari Tempat"
 
 ## Installation
-- git clone this repository
+- clone this repository
 ```
 git clone https://github.com/BatuNiisanDev/commontime-finder
 ```
