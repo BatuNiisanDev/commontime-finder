@@ -10,10 +10,6 @@ the purpose of this app:
 ```
 pip install ipython
 ```
-### Pandas
-```
-pip install pandas
-```
 ### Google places API
 optional, API key required when using "Cari Tempat"
 
