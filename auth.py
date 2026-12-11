@@ -1,9 +1,4 @@
 """Registrasi & login pengguna.
-
-Dikembangkan dari main.py (referensi awal: Bryan Randle @BryanJR - BatuNiisanDev 2026).
-Perubahan: password di-hash (PBKDF2 + salt), username unik, ID berurutan,
-password disembunyikan saat diketik, tanpa dependensi IPython/pandas.
-
 Format users.csv: user_id, username, email, salt, password_hash
 """
 import getpass
