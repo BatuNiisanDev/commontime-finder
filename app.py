@@ -1,7 +1,4 @@
-"""Common Time Finder - aplikasi CLI utama yang menggabungkan semua modul.
-
-Jalankan:  python app.py
-"""
+#Common Time Finder - aplikasi CLI utama yang menggabungkan semua modul.
 import auth
 import finder
 import groups
