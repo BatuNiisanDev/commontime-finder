@@ -78,7 +78,15 @@ def get_members(group_id):
 
 def show_members(group):
     ui.header(f"Anggota Grup: {group['name']}")
-    for i, m in enumerate(get_members(group["id"]), start=1):
+
+    members = get_members(group["id"])
+    print(f"Jumlah anggota : {len(members)}")
+
+    if not members:
+        print("Anggota belum ditemukan dalam grup ini.")
+        return
+    
+    for i, m in enumerate(members, start=1):
         role = " (Ketua)" if m["id"] == group["leader_id"] else ""
         print(f"  {i}. {m['username']}{role} - {m['email']}")
 
